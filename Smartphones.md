@@ -13,7 +13,11 @@
 1. Connect phone to pc with cable
 1. Go to C:\Users\Admin\AppData\Local\Android\sdk\platform-tools
 1. Unzip ROM content to this directory C:\Users\Admin\AppData\Local\Android\sdk\platform-tools
-1. Run "fastboot devices" you should see your phone if not:
+1. Run "fastboot devices" you should see your phone 
+```bash
+fastboot devices
+```
+1. if not:
   1. Go to device manager - you see Andoid? device
   1. Click update drivers -> select folder -> C:\Users\Admin\AppData\Local\Android\sdk\extras\google\usb_driver
   1. phone should now appear on "fastboot devices"
