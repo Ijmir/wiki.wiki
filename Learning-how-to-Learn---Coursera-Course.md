@@ -1,4 +1,21 @@
-# Procrastication
+#
+
+# Chunk (I call it compilation)
+1. Chunks is a network of neurons that compactly synthesises key ideas or actions.
+1. Chunks are build with focused attention, understanding and practice.
+1. Recall - remembering without looking on the page is one of the best ways to help the chunking process.
+1. Recall the material in different places. to not associate stuff with the location.
+1. Transfer - idea that a chunk that is learned in one area can be transformed into an idea in a different area because it shares similar ideas and concepts. Programming - Human Behaviour.
+1. Interleave - practice different concepts, approaches and techniques in one session???
+1. Avoid Illusion of competence in learning by testing yourself
+1. Minimise highlighting
+1. Avoid practicing easy stuff
+1. Deliberate practice difficult stuff
+1. Einstellung - idea that is present in mind (developed and strengthened) is blocking you to reach the optimal solution
+1. If you choke, overlearning can help (in lectures for example)
+1. Law of serendipity - lady luck favours the one who tries
+
+# Procrastination
 1. Keep a planner journal to check what does and doesn't work
 1. Commit yourself to task and routines each day
 1. Write tasks for the next day the night before so brain has time to analyse them
@@ -22,7 +39,6 @@
 1. Use willpower to avoid procrastication cues like internet surfing, chat application, internet stores etc...
 
 # Memory
-
 1. Long term memory needs practice and repeat on several days
 1. Working memory - only 4 items in paralel
 1. Visual and spacial memory system are very powerful and can be used to remember. Imagine a ridiculous image that is connected to what you want to remember. Try to hear, smell, feel, write
