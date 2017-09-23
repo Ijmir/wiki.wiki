@@ -1,4 +1,27 @@
 # Procrastication
+1. Keep a planner journal to check what does and doesn't work
+1. Commit yourself to task and routines each day
+1. Write tasks for the next day the night before so brain has time to analyse them
+1. Arrange work to a series of small challenges with rewards - pomodoros
+1. Delay rewards until the tasks is done.
+1. Habits:
+    1. Cue - the trigger for procrastination
+        1. location - when I'm in certain location I might do something that will make me to procrastinate
+        1. time - time is not right so I procrastinate
+        1. how you feel - some is not right so I procrastinate
+        1. reactions - stuff that happen around that make you to procrastinate
+    1. The routine - Zombie mode, response when receiving the cue
+        1. plan - remove a phone when you study, find a quiet stop in library, disconnect internet
+    1. The reward - moving mind focus to something pleasant like youtube is easy and fun but harmful in longrun
+    1. The belief - To change a habit you need to change the underlying belief
+1. Find a nice and quiet place
+1. Trust your system. When its time to relax you just relax without feeling of guilt or worry
+1. Have backup plan if you still procrastinate
+1. Eat your frogs first every day
+1. Focus on process instead of product. Process is sit comfortably in a quiet place and start a times for 25 minutes and start working/studying. Product is "finish chapter 4 and 5 on topic x"
+1. Use willpower to avoid procrastication cues like internet surfing, chat application, internet stores etc...
+
+
 
 # Memory
 
