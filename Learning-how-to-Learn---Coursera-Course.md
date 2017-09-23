@@ -1,7 +1,11 @@
+# Procrastication
+
+# Memory
+
 # Renaissance Learning and unlocking your potential
 1. Metaphor and analogies good for remembering and understanding
-1. Ramon?
-1. Ramon?
+1. Practicing create highways in the brain that help different parts to communicate
+1. Perseverance - the virtue of the less briliant 
 1. Review your work by yourself or work with friends. The first time only one mode of thinking work - its hard to spot errors.
 1. Use taking test checklist
     1. Did you make a serious effort to understand the text
