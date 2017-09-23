@@ -21,9 +21,14 @@
 1. Focus on process instead of product. Process is sit comfortably in a quiet place and start a times for 25 minutes and start working/studying. Product is "finish chapter 4 and 5 on topic x"
 1. Use willpower to avoid procrastication cues like internet surfing, chat application, internet stores etc...
 
-
-
 # Memory
+
+1. Long term memory needs practice and repeat on several days
+1. Working memory - only 4 items in paralel
+1. Visual and spacial memory system are very powerful and can be used to remember. Imagine a ridiculous image that is connected to what you want to remember. Try to hear, smell, feel, write
+1. Associate numbers with years or running times build version
+1. Memory palace
+
 
 # Renaissance Learning and unlocking your potential
 1. Metaphor and analogies good for remembering and understanding
