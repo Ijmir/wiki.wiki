@@ -1,4 +1,6 @@
-#
+# Focused mode vs Diffuse
+1. Sit relax in chair and keys fall. But you almost asleep. so you entered the diffuse mode and can you it in your focus mode now.
+1. Sleep, rest, walk, shower etc... help in diffuse mode
 
 # Chunk (I call it compilation)
 1. Chunks is a network of neurons that compactly synthesises key ideas or actions.
