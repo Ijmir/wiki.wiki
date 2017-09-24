@@ -1,3 +1,5 @@
+# Prerequisites
+
 Make sure to have python 2.7 and higher.
 
 `sudo -H easy-install pip` install pip
@@ -12,3 +14,32 @@ Make sure to have python 2.7 and higher.
 
 `source bin/activate` activate the virtual environment
 
+`deactivate` deactivate the virtual environment
+
+`pip install --upgrade tensorflow` install non cpu based tensor flow
+
+# Running
+
+`python` enter python repl
+
+```python
+import tensorflow as tf
+
+#build graph
+a = tf.constant(1, name = "a")
+b = tf.constant(2, name = "b")
+c = tf.constant(3, name = "c")
+d = tf.constant(4, name = "d")
+mul = tf.multiply(a, b, name = "mul")
+div = tf.div(c, d, name = "div")
+addn = tf.add_n([mul, div], name = "addn")
+
+#run graph
+sess = tf.session()
+sess.run(addn);
+writer = tf.summary.FileWriter('./m2_example1', sess.graph)
+writer.close()
+sess.close()
+```
+
+`tensorboard --log-dir="m2_example1"`
