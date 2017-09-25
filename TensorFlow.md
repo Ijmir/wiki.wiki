@@ -20,8 +20,6 @@ Make sure to have python 2.7 and higher.
 
 # Running
 
-`python` enter python repl
-
 ```python
 import tensorflow as tf
 
@@ -42,4 +40,4 @@ writer.close()
 sess.close()
 ```
 
-`tensorboard --log-dir="m2_example1"`
+`tensorboard --log-dir="m2_example1"` Run tensor board
