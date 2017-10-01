@@ -32,6 +32,9 @@ mul = tf.multiply(a, b, name = "mul")
 div = tf.div(c, d, name = "div")
 addn = tf.add_n([mul, div], name = "addn")
 
+numarr = tf.constant([1,2,3], name = "numarr")
+sum_numarr = tf.reduce_sum(numarr, name = "sum_numarr"
+
 #run graph
 sess = tf.session()
 sess.run(addn);
