@@ -15,3 +15,11 @@ div {
     margin: auto;
 }
 ```
+
+```
+.centerFlex {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+```
