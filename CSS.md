@@ -16,6 +16,7 @@ div {
 }
 ```
 
+(when not fixed)
 ```
 .centerFlex {
   align-items: center;
